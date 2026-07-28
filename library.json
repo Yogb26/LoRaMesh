@@ -1,0 +1,94 @@
+{
+    "name": "LoRaMesh V4",
+    "version": "4.0.0",
+    "description": "LoRaMesh V4 — ESP32 mesh library with BLE, E22 LoRa, ESP-NOW bridge, JSON config, and frame encoding",
+    "keywords": [
+        "lora",
+        "mesh",
+        "esp32",
+        "esp-now",
+        "ble",
+        "e22",
+        "bridge",
+        "loramesh-v4"
+    ],
+    "authors": [
+        {
+            "name": "LoRaMesh V4 Contributors"
+        }
+    ],
+    "license": "MIT",
+    "frameworks": [
+        "arduino"
+    ],
+    "platforms": [
+        "espressif32"
+    ],
+    "headers": [
+        "LoRaMeshV4.h",
+        "LoRaMeshSDK.h"
+    ],
+    "build": {
+        "includeDir": ".",
+        "srcDir": "loramesh",
+        "flags": [
+            "-std=gnu++17",
+            "-D FRAME_ENABLE_CRC=1",
+            "-D LORAMESH_V4=1"
+        ],
+        "srcFilter": [
+            "+<base/MACAddress.cpp>",
+            "+<base/IPv4Address.cpp>",
+            "+<base/IPv6Address.cpp>",
+            "+<base/UUID.cpp>",
+            "+<base/DeviceID.cpp>",
+            "+<config/JsonConfigParser.cpp>",
+            "+<bridge/TransportBridge.cpp>",
+            "+<frame/*.cpp>",
+            "+<utils/*.cpp>",
+            "-<transport/tcp/*>",
+            "-<transport/ble/*>",
+            "-<transport/espnow/*>",
+            "-<transport/e22/*>",
+            "-<esp32/*>",
+            "-<drivers/*>"
+        ]
+    },
+    "examples": [
+        {
+            "name": "BasicInterfaces",
+            "base": "examples/BasicInterfaces",
+            "files": [
+                "BasicInterfaces.ino"
+            ]
+        },
+        {
+            "name": "FrameEncodeDecode",
+            "base": "examples/FrameEncodeDecode",
+            "files": [
+                "FrameEncodeDecode.ino"
+            ]
+        },
+        {
+            "name": "ApplicationServices",
+            "base": "examples/ApplicationServices",
+            "files": [
+                "ApplicationServices.ino"
+            ]
+        },
+        {
+            "name": "TransportMock",
+            "base": "examples/TransportMock",
+            "files": [
+                "TransportMock.ino"
+            ]
+        },
+        {
+            "name": "BleE22EspNowBridge",
+            "base": "examples/BleE22EspNowBridge",
+            "files": [
+                "BleE22EspNowBridge.ino"
+            ]
+        }
+    ]
+}
