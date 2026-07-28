@@ -1,6 +1,6 @@
 # LoRaMesh V4
 
-ESP32 mesh networking library with frame encoding, device identity, JSON configuration, and a multi-transport bridge (BLE → E22 LoRa → ESP-NOW).
+ESP32 mesh networking library by **Yogesh Borse** — frame encoding, device identity, JSON configuration, and a multi-transport bridge (BLE → E22 LoRa → ESP-NOW).
 
 **Version:** 4.0.0  
 **Include:** `#include <LoRaMeshV4.h>` (or legacy `LoRaMeshSDK.h`)

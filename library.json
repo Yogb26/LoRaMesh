@@ -14,7 +14,9 @@
     ],
     "authors": [
         {
-            "name": "LoRaMesh V4 Contributors"
+            "name": "Yogesh Borse",
+            "email": "",
+            "maintainer": true
         }
     ],
     "license": "MIT",
